@@ -1,0 +1,42 @@
+[gd_scene load_steps=3 format=3 uid="uid://djiot6hnkp3fp"]
+
+[ext_resource type="PackedScene" uid="uid://c6o6kqf1s8gfb" path="res://scenes/window_default.tscn" id="1_dn72j"]
+[ext_resource type="Theme" uid="uid://cqt33qogmn82i" path="res://theme/defualt_theme.tres" id="1_th188"]
+
+[node name="Battle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_th188")
+
+[node name="Bottom" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -48.0
+offset_right = 100.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("1_th188")
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Enemies" parent="Bottom" instance=ExtResource("1_dn72j")]
+layout_mode = 2
+
+[node name="Players" parent="Bottom" instance=ExtResource("1_dn72j")]
+layout_mode = 2
+size_flags_stretch_ratio = 1.5
+
+[node name="Options" parent="." instance=ExtResource("1_dn72j")]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0

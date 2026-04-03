@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://c6o6kqf1s8gfb"]
+
+[ext_resource type="Texture2D" uid="uid://cd17g770t413n" path="res://resources/menu_background.png" id="1_0bl8c"]
+
+[node name="WindoDefault" type="NinePatchRect"]
+size_flags_horizontal = 3
+texture = ExtResource("1_0bl8c")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4

@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://dneeip0xbia21"]
+
+[ext_resource type="Script" uid="uid://btnn1yhp5ppf6" path="res://scripts/battle_unit.gd" id="1_njnh6"]
+[ext_resource type="Script" uid="uid://d0xtm17ugtont" path="res://scripts/battle_action.gd" id="2_gw114"]
+[ext_resource type="Script" uid="uid://bdsygmlm31is2" path="res://scripts/action_effect.gd" id="3_j6crx"]
+
+[node name="BattleUnit" type="Node"]
+script = ExtResource("1_njnh6")
+
+[node name="BattleAction" type="Node" parent="."]
+script = ExtResource("2_gw114")
+
+[node name="ActionEffect" type="Node" parent="BattleAction"]
+script = ExtResource("3_j6crx")
